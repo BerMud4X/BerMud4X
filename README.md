@@ -13,7 +13,6 @@
 
 <br/><br/>
 
-<a href="https://kodiko.io/"><img src="https://img.shields.io/badge/Website-kodiko.io-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1e1b4b" /></a>
 <a href="https://www.linkedin.com/in/bernardo-fernandes-de-sousa-93262121b"><img src="https://img.shields.io/badge/LinkedIn-Connect-4338ca?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e1b4b" /></a>
 <a href="mailto:fernandesousab@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-6d28d9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e1b4b" /></a>
 <a href="https://github.com/BerMud4X"><img src="https://img.shields.io/badge/GitHub-Follow-5b21b6?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1b4b" /></a>
@@ -127,16 +126,6 @@ Built the data side of the study end to end: embedded acquisition hardware, forc
 
 ## Experience
 
-### Founder · [Kodiko](https://kodiko.io/)
-<img src="https://img.shields.io/badge/2026%20%E2%80%94%20Present-1e1b4b?style=flat-square" />
-
-Independent development studio.
-
-- Python data processing tools
-- Testing with pytest and versioned development with Git
-
-![](https://img.shields.io/badge/Python-4c1d95?style=flat-square) ![](https://img.shields.io/badge/pandas-5b21b6?style=flat-square) ![](https://img.shields.io/badge/pytest-6d28d9?style=flat-square)
-
 ### Clinical Biomechanics Research Engineer · Fonds de Dotation Station Debout, Paris
 <img src="https://img.shields.io/badge/Oct%202024%20%E2%80%94%20Apr%202026-1e1b4b?style=flat-square" />
 
@@ -233,7 +222,6 @@ Open To:
 <a href="mailto:fernandesousab@gmail.com"><img src="https://img.shields.io/badge/Gmail-fernandesousab%40gmail.com-6d28d9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e1b4b" /></a>
 <br/>
 <a href="https://github.com/BerMud4X"><img src="https://img.shields.io/badge/GitHub-BerMud4X-5b21b6?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1b4b" /></a>
-<a href="https://kodiko.io/"><img src="https://img.shields.io/badge/Website-kodiko.io-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1e1b4b" /></a>
 
 </div>
 
