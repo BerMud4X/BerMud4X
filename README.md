@@ -126,7 +126,7 @@ Built the data side of the study end to end: embedded acquisition hardware, forc
 
 ## Experience
 
-### Data Engineer (Work-Study) · [MyoDev](https://myodev.com), Lille
+### Data Engineer (Work-Study) · [MyoDev](https://www.myodev.cloud/), Lille
 <img src="https://img.shields.io/badge/Sep%202026%20%E2%80%94%20Present-1e1b4b?style=flat-square" />
 
 Healthtech company building EMG biofeedback and movement analysis tools for rehabilitation.
