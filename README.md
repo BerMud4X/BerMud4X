@@ -117,6 +117,7 @@ Research work on functional electrical stimulation (FES) driven by AI for the ne
 | **Field** | Neuro-rehabilitation, spinal cord injury |
 | **My role** | Protocol design, measurement devices, data processing and analysis |
 | **Outcome** | Co-author (2nd of 8), *Journal of NeuroEngineering and Rehabilitation*, Springer, 2026 |
+| **Paper** | [Read the publication on Springer](https://link.springer.com/article/10.1186/s12984-026-01953-4) |
 
 Built the data side of the study end to end: embedded acquisition hardware, force-sensor calibration, and Python scripts that automated the processing and analysis of experimental data.
 
@@ -190,7 +191,7 @@ Research on neuro-rehabilitation for spinal cord injury patients (internship fro
 
 | Recognition | Details |
 |:--|:--|
-| **Scientific Publication** | Co-author (2nd of 8), *Journal of NeuroEngineering and Rehabilitation*, Springer Nature, 2026 |
+| **Scientific Publication** | Co-author (2nd of 8), [*Feasibility of AI-driven multichannel FES-assisted gait and cycling training in chronic neurological disorders: a case series*](https://link.springer.com/article/10.1186/s12984-026-01953-4), Journal of NeuroEngineering and Rehabilitation, vol. 23, art. 144, Springer Nature, 2026 |
 
 </div>
 
