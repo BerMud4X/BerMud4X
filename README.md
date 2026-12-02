@@ -166,7 +166,7 @@ Research on neuro-rehabilitation for spinal cord injury patients (internship fro
 
 ## Education
 
-<img src="https://img.shields.io/badge/Master's%20Degree-Machine%20Learning%20Engineering-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
+<img src="https://img.shields.io/badge/Master's%20Degree-Machine%20Learning%20Engineering%20%C2%B7%20LIORA%20%E2%80%93%20Mines%20Paris%20%E2%80%93%20PSL-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
 <img src="https://img.shields.io/badge/Bachelor's%20Degree-Sport%20Science-1e1b4b?style=for-the-badge&labelColor=6d28d9" />
 <img src="https://img.shields.io/badge/DU-3R%20Sant%C3%A9-1e1b4b?style=for-the-badge&labelColor=5b21b6" />
 
