@@ -126,6 +126,17 @@ Built the data side of the study end to end: embedded acquisition hardware, forc
 
 ## Experience
 
+### Data Engineer (Work-Study) · [MyoDev](https://myodev.com), Lille
+<img src="https://img.shields.io/badge/Sep%202026%20%E2%80%94%20Present-1e1b4b?style=flat-square" />
+
+Healthtech company building EMG biofeedback and movement analysis tools for rehabilitation.
+
+- Validated a computer vision video goniometry pipeline (Sports2D) against a reference goniometer on 25 movements
+- Fixed the anatomical calibration in the MyoData app to make measurements reliable
+- Processed and structured clinical measurement data (sEMG, joint angles)
+
+![](https://img.shields.io/badge/Python-4c1d95?style=flat-square) ![](https://img.shields.io/badge/Computer%20Vision-5b21b6?style=flat-square) ![](https://img.shields.io/badge/sEMG-6d28d9?style=flat-square) ![](https://img.shields.io/badge/Data%20Validation-7c3aed?style=flat-square)
+
 ### Clinical Biomechanics Research Engineer · Fonds de Dotation Station Debout, Paris
 <img src="https://img.shields.io/badge/Oct%202024%20%E2%80%94%20Apr%202026-1e1b4b?style=flat-square" />
 
