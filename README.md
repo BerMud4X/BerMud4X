@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Master-Machine%20Learning%20Engineer-6d28d9?style=flat-square&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Master's%20Degree-Machine%20Learning%20Engineering-6d28d9?style=flat-square&labelColor=0d1117" />
 <img src="https://img.shields.io/badge/Location-Paris%20Region%2C%20France-4338ca?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0d1117" />
 
 <br/><br/>
@@ -166,21 +166,13 @@ Research on neuro-rehabilitation for spinal cord injury patients (internship fro
 
 ## Education
 
-**Machine Learning**
-
-<img src="https://img.shields.io/badge/Master-Machine%20Learning%20Engineer-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
-
-**Health & Sport Sciences**
-
-<img src="https://img.shields.io/badge/DU-3R%20Sant%C3%A9-1e1b4b?style=for-the-badge&labelColor=6d28d9" />
-<img src="https://img.shields.io/badge/L1%20STAPS-APAS-1e1b4b?style=for-the-badge&labelColor=6d28d9" />
+<img src="https://img.shields.io/badge/Master's%20Degree-Machine%20Learning%20Engineering-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
+<img src="https://img.shields.io/badge/Bachelor's%20Degree-Sport%20Science-1e1b4b?style=for-the-badge&labelColor=6d28d9" />
+<img src="https://img.shields.io/badge/DU-3R%20Sant%C3%A9-1e1b4b?style=for-the-badge&labelColor=5b21b6" />
 
 **Languages**
 
-<img src="https://img.shields.io/badge/French-Native-1e1b4b?style=flat-square&labelColor=4338ca" />
-<img src="https://img.shields.io/badge/Portuguese-C2-1e1b4b?style=flat-square&labelColor=4338ca" />
-<img src="https://img.shields.io/badge/English-B2-1e1b4b?style=flat-square&labelColor=4338ca" />
-<img src="https://img.shields.io/badge/Spanish-A2-1e1b4b?style=flat-square&labelColor=4338ca" />
+<img src="https://img.shields.io/badge/French-Native-1e1b4b?style=flat-square&labelColor=4338ca" /> <img src="https://img.shields.io/badge/Portuguese-Native-1e1b4b?style=flat-square&labelColor=4338ca" /> <img src="https://img.shields.io/badge/English-B2-1e1b4b?style=flat-square&labelColor=4338ca" /> <img src="https://img.shields.io/badge/Spanish-A2-1e1b4b?style=flat-square&labelColor=4338ca" />
 
 ---
 
