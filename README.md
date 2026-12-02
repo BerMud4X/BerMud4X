@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:312e81,75:5b21b6,100:7c3aed&height=230&section=header&text=Bernardo%20Fernandes%20de%20Sousa&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20Engineer%20%E2%80%A2%20Data%20%26%20AI%20for%20Healthcare&descSize=18&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:312e81,75:5b21b6,100:7c3aed&height=230&section=header&text=Bernardo%20Fernandes%20de%20Sousa&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20Engineer%20%E2%80%A2%20Data%20and%20AI%20for%20Healthcare&descSize=18&descAlignY=58" width="100%" />
 
 <a href="https://github.com/BerMud4X">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Machine+Learning+Engineer;Putting+data+and+AI+to+work+for+healthcare;Biosignals+%E2%80%A2+Biomechanics+%E2%80%A2+Neuro-rehabilitation;Co-author+%E2%80%94+Journal+of+NeuroEngineering+and+Rehabilitation" alt="Typing SVG" />
@@ -8,8 +8,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Track-Machine%20Learning%20Engineer-4c1d95?style=flat-square&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/DU-3R%20Sant%C3%A9-6d28d9?style=flat-square&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Master-Machine%20Learning%20Engineer-6d28d9?style=flat-square&labelColor=0d1117" />
 <img src="https://img.shields.io/badge/Location-Paris%20Region%2C%20France-4338ca?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0d1117" />
 
 <br/><br/>
@@ -22,8 +21,6 @@
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=BerMud4X&label=Profile%20Views&style=flat-square&color=7c3aed" />
-<img src="https://img.shields.io/github/followers/BerMud4X?label=Followers&style=flat-square&color=6d28d9&labelColor=0d1117&logo=github" />
-<img src="https://img.shields.io/github/stars/BerMud4X?label=Stars&style=flat-square&color=4338ca&labelColor=0d1117&logo=github" />
 
 </div>
 
@@ -171,7 +168,7 @@ Research on neuro-rehabilitation for spinal cord injury patients (internship fro
 
 **Machine Learning**
 
-<img src="https://img.shields.io/badge/Machine%20Learning%20Engineer-Work--study%20program-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
+<img src="https://img.shields.io/badge/Master-Machine%20Learning%20Engineer-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
 
 **Health & Sport Sciences**
 
