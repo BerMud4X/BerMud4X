@@ -122,6 +122,38 @@ Built the data side of the study end to end: embedded acquisition hardware, forc
 
 </details>
 
+<details>
+<summary><b>Hazardous Asteroid Classifier</b> — Machine learning on NASA data</summary>
+
+<br/>
+
+Can we predict NASA's "potentially hazardous asteroid" flag, and how much of it is just a two-number rule? Data pulled from the NASA NeoWs API (6,000 asteroids, 5,676 used).
+
+| | |
+|:--|:--|
+| **Stack** | ![](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square) |
+| **Data** | Cached, rate-limited API pipeline; imbalanced target (19.5 % hazardous) |
+| **Model A** | Random forest on orbit shape only: precision 0.48, recall 0.57 |
+| **Model B** | Depth-2 decision tree on MOID + H: precision 1.00, recall 0.97, rediscovers NASA's rule |
+| **Repository** | [github.com/BerMud4X/nasa_asteroids_predict](https://github.com/BerMud4X/nasa_asteroids_predict) |
+
+A study in what a label really encodes: a tiny interpretable tree recovers the official definition almost exactly, while a richer model without those features shows how much signal orbit shape alone carries.
+
+</details>
+
+---
+
+## Repositories
+
+<div align="center">
+
+| Repository | Description | Stack |
+|:--|:--|:--|
+| [**MRDA**](https://github.com/BerMud4X/-Medical-Research-Data-Analyzer-MRDA-) | Medical Research Data Analyzer, clinical data exploration (in progress) | Python · pandas · Streamlit |
+| [**nasa_asteroids_predict**](https://github.com/BerMud4X/nasa_asteroids_predict) | Hazardous asteroid classifier on NASA NeoWs data | Python · scikit-learn |
+
+</div>
+
 ---
 
 ## Experience
