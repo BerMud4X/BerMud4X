@@ -180,30 +180,7 @@ Research on neuro-rehabilitation for spinal cord injury patients (internship fro
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=BerMud4X&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=8b5cf6&ring_color=7c3aed&count_private=true&include_all_commits=true&rank_icon=github" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BerMud4X&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" height="170" />
-
 <img src="https://streak-stats.demolab.com?user=BerMud4X&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=312e81" width="70%" />
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=BerMud4X&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=7" />
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BerMud4X&bg_color=0d1117&color=c4b5fd&line=7c3aed&point=a78bfa&area=true&area_color=5b21b6&hide_border=true&custom_title=Contribution%20Graph" width="100%" />
 
 </div>
 
