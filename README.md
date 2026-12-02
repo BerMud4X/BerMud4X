@@ -241,8 +241,8 @@ Open To:
 
 <div align="center">
 
-<i>"Medicine is a science of uncertainty and an art of probability."</i><br/>
-<sub>— William Osler</sub>
+<i>"If I have seen further, it is by standing on the shoulders of giants."</i><br/>
+<sub>— Isaac Newton</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,25:5b21b6,60:312e81,100:0d1117&height=130&section=footer" width="100%" />
 
