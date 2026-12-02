@@ -75,7 +75,7 @@ I bring a **product engineering mindset** shaped by the field: understand the pa
 | **Biosignals & Biomechanics** | ![](https://img.shields.io/badge/Advanced-7c3aed?style=flat-square) | Force and physiological signal acquisition, calibration, statistical analysis |
 | **Machine Learning** | ![](https://img.shields.io/badge/Intermediate-6d28d9?style=flat-square) | scikit-learn, feature engineering, model evaluation |
 | **Computer Vision** | ![](https://img.shields.io/badge/Intermediate-5b21b6?style=flat-square) | OpenCV, image processing |
-| **Deep Learning** | ![](https://img.shields.io/badge/Learning-4338ca?style=flat-square) | PyTorch, TensorFlow |
+| **Deep Learning** | ![](https://img.shields.io/badge/Learning-4338ca?style=flat-square) | PyTorch, TensorFlow, Keras |
 | **Embedded & IoT** | ![](https://img.shields.io/badge/Advanced-7c3aed?style=flat-square) | ESP32, Arduino / C++, sensors, real-time data acquisition |
 
 </div>
